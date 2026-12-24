@@ -1,0 +1,20 @@
+# Bảo mật — TUYỆT ĐỐI KHÔNG đẩy khóa ký Android lên GitHub công khai
+*.keystore
+
+# File sao lưu cục bộ, bản build phát hành & log máy cá nhân
+_backup/
+dist/
+errors.txt
+traceback.txt
+log.txt
+
+# File biên dịch & save cục bộ của Ren'Py
+game/cache/
+game/saves/
+*.rpyc
+*.rpyb
+*.rpymc
+*.bak
+*~
+Thumbs.db
+.DS_Store
